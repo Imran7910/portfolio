@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="main.js" defer></script>
+</head>
+<body>
+    <header>
+        <div class="container">
+        <nav>
+          <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#Contact">Contact</a></li>
+          </ul>  
+        </nav>
+        <button class="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </button>
+        <div class="theme-switcher">
+            <label for="theme-toggle" class="switch-label">
+            <input type="checkbox" id="theme-toggle" class="switch-checkbox">
+            <span class="slider"></span>
+            </label>
+        </div>
+        </div>
+        <section id="hero">
+            <div class="container">
+                <h1>IMRAN</h1>
+                <p class="hero-subtitle">Creative Web Developer & UI/UX Enthusiast</p>
+                <p>I design and build beautiful, responsive, and user-friendly websites and applications.</p> 
+            </div>
+        </section>
+        <section id="about">
+            <div class="container">
+                <h2>About Me</h2>
+                <div class="about-container">
+                    <div class="about-image">
+                      <img src="images\profile image.jpeg" alt="A professional headshot of [Your Name] smiling, with a neutral background." width="300" height="300">  
+                    </div>
+                </div>
+                <div class="about-text">
+                    <p>Hello! I'm Imran, a passionate web developer with a love for creating engaging and intuitive user experiences. With a strong foundation in front-end and back-end development, I enjoy bringing ideas to life through code.</p>
+                    <p>My journey in web development started with a curiosity for how websites work, and it has grown into a fulfilling career where I get to combine creativity with technical skills. I am constantly learning and exploring new technologies to stay ahead in this ever-evolving field.</p>
+                    <p>When I'm not coding, you can find me exploring the latest design trends, contributing to open-source projects, or enjoying outdoor activities. I believe in the power of collaboration and am always open to new opportunities and challenges.</p>
+                </div>
+            </div>
+        </section>
+        <section id="projects">
+            <div class="container">
+                <h2>My projects</h2>
+                <div class="projects-container">
+                    <div class="project-card">
+                        <img src="images\code.jpeg" alt="A screenshot or mockup of project one" class="project-image">
+                        <div class="project-info">
+                            <h3>Project One</h3>
+                            <p>A brief description of project one, highlighting its features and technologies used.</p>
+                        </div>
+                        <div class="projects-links">
+                            <a href="#" target="_blank">Live demo</a>
+                            <a href="#" target="_blank">View code</a>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <img src="images\laptop.jpeg" alt="A screenshot or mockup of project one" class="project-image">
+                        <div class="project-info">
+                            <h3>Project Two</h3>
+                            <p>A brief description of project two, highlighting its features and technologies used.</p>
+                        </div>
+                        <div class="projects-links">
+                            <a href="#" target="_blank">Live demo</a>
+                            <a href="#" target="_blank">View code</a>
+                        </div>
+                    </div>
+                    <div class="project-card">
+                        <img src="images\technology.jpeg" alt="A screenshot or mockup of project one" class="project-image">
+                        <div class="project-info">
+                            <h3>Project Three</h3>
+                            <p>A brief description of project three, highlighting its features and technologies used.</p>
+                        </div>
+                        <div class="projects-links">
+                            <a href="#" target="_blank">Live demo</a>
+                            <a href="#" target="_blank">View code</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="Contact">
+            <div class="container">
+                <h2>Contact Me</h2>
+                <p>Feel free to reach out if you have any questions or would like to collaborate!</p>
+                <form id="contact-form"
+                action="https://formspree.io/f/xbdnowdw"
+                method="post">
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" name="name" placeholder="Your Name" required>
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" placeholder="Your Email" required>
+                    <label for="messages">Message:</label>
+                    <textarea id="messages" name="message" rows="5" placeholder="Your Message"></textarea>
+                    <div id="form-status"></div>
+                    <label for="phnumber">Phone Number:</label>
+                    <input type="tel" id="phnumber" name="your_number" placeholder="mobile number" required>
+                    <button type="submit" class="btn">Submit</button>
+                </form>
+            </div>
+        </section>
+    </header>
+    <footer>
+        <div class="container">
+            <p>&copy;2026 IMRAN. All rights reserved.</p>
+            <ul>
+                <li><a href="https://github.com/" target="_blank">GitHub</a></li>
+                <li><a href="https://www.linkedin.com/in/imran-shaik-37788326b/" target="_blank">LinkedIn</a></li>
+                <li><a href="https://www.instagram.com/stoic__.x/?hl=en" target="_blank">Instagram</a></li>
+            </ul>
+        </div>
+    </footer>
+</body>
+</html>
